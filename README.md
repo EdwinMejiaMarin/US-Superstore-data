@@ -1,6 +1,6 @@
 # US Superstore Sales & Profitability Analysis
 
-**English** | [Espa?ol](README.es.md)
+**English** | [Español](README.es.md)
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-EDA-150458?logo=pandas&logoColor=white)
